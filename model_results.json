@@ -1,0 +1,22 @@
+{
+  "Logistic Regression": {
+    "cv_mean_accuracy": 0.9603368176538908,
+    "cv_std_accuracy": 0.006055521247127386,
+    "test_accuracy": 0.9583333333333334
+  },
+  "K-Nearest Neighbors": {
+    "cv_mean_accuracy": 0.9881629887727449,
+    "cv_std_accuracy": 0.008709260736124512,
+    "test_accuracy": 0.9861111111111112
+  },
+  "Support Vector Machine": {
+    "cv_mean_accuracy": 0.9881654084397986,
+    "cv_std_accuracy": 0.0052213387546574345,
+    "test_accuracy": 0.9916666666666667
+  },
+  "Neural Network (MLP)": {
+    "cv_mean_accuracy": 0.9672909407665505,
+    "cv_std_accuracy": 0.010241260742844958,
+    "test_accuracy": 0.9694444444444444
+  }
+}
